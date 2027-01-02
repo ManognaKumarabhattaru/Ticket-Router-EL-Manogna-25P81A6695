@@ -114,6 +114,6 @@ jobs:
           context: .
           push: true
           tags: |
-  ghcr.io/manognakumarabhattaru/ticketrouter:latest
-  ghcr.io/manognakumarabhattaru/ticketrouter:${{ github.sha }}
+           ghcr.io/manognakumarabhattaru/ticketrouter:latest
+           ghcr.io/manognakumarabhattaru/ticketrouter:${{ github.sha }}
 
